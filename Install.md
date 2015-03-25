@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-asdfsdf
-=======
 # Installing
 *Installing PMQu requires beginner skills in using Visual Basic for Microsoft Office Applications (VBA), and the ability to unzip a Zip archive.* 
 ## First Time Instructions
@@ -106,5 +103,3 @@ To upgrade to the latest version of PMQu, follow these steps to remove the old v
 # FAQ
 ##How to turn off a quality check
 Checks may be excluded for individual tasks by listing the unwanted check numbers, comma separated, in a "Health Check Exclusions" custom Text Column. Checks may be turned off for the whole project by listing the check numbers in this column in the Project Summary Task.  
-# License
->>>>>>> move detail to wiki
