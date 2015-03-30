@@ -1,4 +1,5 @@
 # Installing
+============
 *Installing PMQu requires beginner skills in using Visual Basic for Microsoft Office Applications (VBA), and the ability to unzip a Zip archive.* 
 ## First Time Instructions
 ### Install PMQu for the first time
