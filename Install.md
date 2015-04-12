@@ -12,9 +12,9 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 ![Importing PMQu](Resources/importPMQu.png)
 * In the "Import File" dialog box, select the PMQu.bas file that was just unzipped and click "Open"
 * Set the References for the PMQu macro by:
-** Clicking here, here and here
+  * Clicking here, here and here
 ![How to Open the References Dialog](Resources/OpenReferences.png)
-** And then ensuring that the "Microsoft Scripting Runtime" is selected.
+  * And then ensuring that the "Microsoft Scripting Runtime" is selected.
 ![Select Microsoft Scripting Runtime](Resources/References.png)
 * Congratulations! Installed!
 
