@@ -11,11 +11,16 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 * Right click on "Modules" under "ProjectGlobal" and then on "Import File" as shown here:
 ![Importing PMQu](Resources/importPMQu.png)
 * In the "Import File" dialog box, select the PMQu.bas file that was just unzipped and click "Open"
+* Set the References for the PMQu macro by:
+** Clicking here, here and here
+![How to Open the References Dialog](Resources/OpenReferences.png)
+** And then ensuring that the "Microsoft Scripting Runtime" is selected.
+![Select Microsoft Scripting Runtime](Resources/References.png)
 * Congratulations! Installed!
 
 ### Add PMQu to the ribbon
 
-## Upgrade Instructions
+## Upgrade Instruction
 To upgrade to the latest version of PMQu, follow these steps to remove the old version and then proceed as for a First Time Installation
 * Open MS Project
 * Click Alt+F11
