@@ -21,7 +21,7 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 ![Select Macros](Resources/QuickAccessMacros.png)
   * Click here and here to select and then Add the PMQuQualityCheck macro  
 ![Add the PMQuQualityCheck macro](Resources/ChooseandAdd.png)
-  * The default icon for PMQu can be altered by clicking here and here.  
+  * The default icon for PMQu can be altered by clicking here and here on the right hand side of the dialog.  
 ![Change the Icon](Resources/SelectModifyIcon.png)
   * Click any icon and then OK  
 ![Choose the Icon](Resources/SmileyOK.png)
@@ -29,6 +29,6 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 ![Save OK](Resources/AllDoneOK.png)
 
 * Congratulations! Installed! To run PMQu simply click on the Quick Options icon you chose.  
-![Run PMQu](Resources/ClickToRun.png)
+![Run PMQu](Resources/ClicktoRun.png)
 
 
