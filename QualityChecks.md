@@ -29,7 +29,20 @@
 |31|Network|Dependency is redundant|The longest path between Tasks will determine the schedule. Dependencies that shortcut the longer path should be removed - they just clutter the schedule.|
 |32|WBS|Project has more than one top level task.|The WBS can have only one top level summary component.|
 |33|Project|Project Summary Task is visible|MS Project's implementation of the Project Summary Task confuses the cleanness of the WBS structure.  Hide the Project Summary Task.|
-|36|Project|Recommend the following settings under File > Options > Schedule  
+|36|Project|Recommend the following settings under File > Options > Schedule| |
+|37|Project|You are not using MS Project 2010 or 2013. Your mileage may vary.|Good luck.|
+|40|Task Identity|Task has blank name|Use unique non-blank names for tasks so that they can be positively identified.|
+|41|WBS|Only this Summary Task's Start Milestone's name may begin with 'Start '|To avoid confusion, use a word like "Begin" instead of "Start" for other milestones.|
+|42|WBS|Only this Summary Task's Finish Milestone's name may begin with 'Finish '|To avoid confusion, use a word like "End" instead of "Finish" for other milestones.|
+|44|Task Identity|Task with duplicate 'Permanent ID' field|If there is a Custom Number Field called "Permanent ID" defined, its value must be unique.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
+|46|Network|Tasks with common predecessors suggests that an Interim Milestone is missing|If tasks "C" and "D" both are preceded by tasks "A" and "B" it would be clearer if you added a milestone "E" between them. Milestone "E" is preceded by both "A" and "B" and also, Milestone "E" is succeeded by both "C" and "D". |
+|47|Project|Recommend the following settings under Project > Project Information: Schedule From [Project Start Date]|MS Project defaults to scheduling from the Project Start Date. Scheduling from another date adds little value but does add opportunity for unexpected behaviour of your project information.|
+|49|Task Identity|Permanent ID field must be 1 or greater|If there is a Custom Number Field called "Permanent ID" defined, its value must be 1 or greater.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
+|50|Resources|Task is Effort Driven.|MS Project defaults to not Effort Driven. The Effort Driven mode adds little value but does add opportunity for unexpected behaviour of your project information.|
+|51|WBS|Start Milestone has a successor which is not a sibling|By definition, a Start Milestone is directly succeeded only by sibling Tasks. |
+|52|WBS|Finish Milestone has a predecessor which is not a sibling|By definition, a Finish Milestone is directly preceded only by sibling Tasks. |
+|53|Task Identity|Milestone must be zero Duration|This is not rocket science.  Milestones have a zero duration.|
+
    New tasks created: [Auto Scheduled]  
    Auto scheduled tasks scheduled on: [Project Start Date]  
    Duration is entered in: [Days]  
@@ -44,22 +57,9 @@
    ☑ New scheduled tasks have estimated durations  
    ☐ Keep task on nearest working day when changing to Automatically Scheduled mode  
    ☐ Show task schedule warnings  
-   ☐ Show task schedule suggestions|These options simplify the operation of MS Project so that the application is not trying to do too much.|
-|37|Project|You are not using MS Project 2010 or 2013. Your mileage may vary.|Good luck.|
-|40|Task Identity|Task has blank name|Use unique non-blank names for tasks so that they can be positively identified.|
-|41|WBS|Only this Summary Task's Start Milestone's name may begin with 'Start '|To avoid confusion, use a word like "Begin" instead of "Start" for other milestones.|
-|42|WBS|Only this Summary Task's Finish Milestone's name may begin with 'Finish '|To avoid confusion, use a word like "End" instead of "Finish" for other milestones.|
-|44|Task Identity|Task with duplicate 'Permanent ID' field|If there is a Custom Number Field called "Permanent ID" defined, its value must be unique.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
-|46|Network|Tasks with common predecessors suggests that an Interim Milestone is missing|If tasks "C" and "D" both are preceded by tasks "A" and "B" it would be clearer if you added a milestone "E" between them. Milestone "E" is preceded by both "A" and "B" and also, Milestone "E" is succeeded by both "C" and "D". |
-|47|Project|Recommend the following settings under Project > Project Information
-   Schedule From [Project Start Date]|MS Project defaults to scheduling from the Project Start Date. Scheduling from another date adds little value but does add opportunity for unexpected behaviour of your project information.|"
-|49|Task Identity|Permanent ID field must be 1 or greater|If there is a Custom Number Field called "Permanent ID" defined, its value must be 1 or greater.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
-|50|Resources|Task is Effort Driven.|MS Project defaults to not Effort Driven. The Effort Driven mode adds little value but does add opportunity for unexpected behaviour of your project information.|
-|51|WBS|Start Milestone has a successor which is not a sibling|By definition, a Start Milestone is directly succeeded only by sibling Tasks. |
-|52|WBS|Finish Milestone has a predecessor which is not a sibling|By definition, a Finish Milestone is directly preceded only by sibling Tasks. |
-|53|Task Identity|Milestone must be zero Duration|This is not rocket science.  Milestones have a zero duration.|
-
-
+   ☐ Show task schedule suggestions|These options simplify the operation of MS Project so that the application is not trying to do too much.
+   
+ 
 # FAQ
 ##How to turn off a quality check
 Checks may be excluded for individual tasks by listing the unwanted check numbers, comma separated, in a "Health Check Exclusions" custom Text Column. Checks may be turned off for the whole project by listing the check numbers in this column in the Project Summary Task.  
