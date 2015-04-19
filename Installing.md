@@ -13,6 +13,7 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 ![How to Open the References Dialog](Resources/OpenReferences.png)
   * And then ensuring that the "Microsoft Scripting Runtime" is selected.
 ![Select Microsoft Scripting Runtime](Resources/References.png)
+
 * Add PMQu to the ribbon to easily run the application
   * Click File and Options
 ![Choose File Options](Resources/ProjectFileOptions.png)
@@ -26,6 +27,7 @@ PMQu is a Visual Basic for Applications macro that works with MS Project 2010-20
 ![Choose the Icon](Resources/SmileyOK.png)
   * Save the item onto the Quick Options Toolbar
 ![Save OK](Resources/AllDoneyOK.png)
+
 * Congratulations! Installed! To run PMQu simply click on the Quick Options icon you chose.
 ![Run PMQu](Resources/ClickToRun.png)
 
