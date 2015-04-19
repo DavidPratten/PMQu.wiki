@@ -29,22 +29,22 @@
 |31|Network|Dependency is redundant|The longest path between Tasks will determine the schedule. Dependencies that shortcut the longer path should be removed - they just clutter the schedule.|
 |32|WBS|Project has more than one top level task.|The WBS can have only one top level summary component.|
 |33|Project|Project Summary Task is visible|MS Project's implementation of the Project Summary Task confuses the cleanness of the WBS structure.  Hide the Project Summary Task.|
-|36|Project|Recommend the following settings under File > Options > Schedule
-   New tasks created: [Auto Scheduled]
-   Auto scheduled tasks scheduled on: [Project Start Date]
-   Duration is entered in: [Days]
-   Work is entered in: [Hours]
-   Default task type: [Fixed Units]
-   ☐ New tasks are effort driven
-   ☐ Autolink inserted or moved tasks
-   ☐ Split in-progress tasks
-   ☐ Update Manually Scheduled tasks when editing links
-   ☐ Tasks will always honor their constraint dates
-   ☑ Show that scheduled tasks have estimated durations
-   ☑ New scheduled tasks have estimated durations
-   ☐ Keep task on nearest working day when changing to Automatically Scheduled mode
-   ☐ Show task schedule warnings
-   ☐ Show task schedule suggestions|These options simplify the operation of MS Project so that the application is not trying to do too much.|"
+|36|Project|Recommend the following settings under File > Options > Schedule  
+   New tasks created: [Auto Scheduled]  
+   Auto scheduled tasks scheduled on: [Project Start Date]  
+   Duration is entered in: [Days]  
+   Work is entered in: [Hours]  
+   Default task type: [Fixed Units]  
+   ☐ New tasks are effort driven  
+   ☐ Autolink inserted or moved tasks  
+   ☐ Split in-progress tasks  
+   ☐ Update Manually Scheduled tasks when editing links  
+   ☐ Tasks will always honor their constraint dates  
+   ☑ Show that scheduled tasks have estimated durations  
+   ☑ New scheduled tasks have estimated durations  
+   ☐ Keep task on nearest working day when changing to Automatically Scheduled mode  
+   ☐ Show task schedule warnings  
+   ☐ Show task schedule suggestions|These options simplify the operation of MS Project so that the application is not trying to do too much.|
 |37|Project|You are not using MS Project 2010 or 2013. Your mileage may vary.|Good luck.|
 |40|Task Identity|Task has blank name|Use unique non-blank names for tasks so that they can be positively identified.|
 |41|WBS|Only this Summary Task's Start Milestone's name may begin with 'Start '|To avoid confusion, use a word like "Begin" instead of "Start" for other milestones.|
