@@ -1,6 +1,6 @@
 #Quality Checks   
-"|Check|Theme|Description|Justification|
-|---:|:---|:---|:---|"
+|Check|Theme|Description|Justification|
+|---:|:---|:---|:---|"
 |1|Resources|Summary with Resource Assignments|Resource Assignments are kept on Activities|
 |2|Network|Summary with Successors|Only Milestones and Tasks participate in the Schedule Network.|
 |3|Network|Summary with Predecessors|Only Milestones and Tasks participate in the Schedule Network.|
@@ -29,7 +29,7 @@
 |31|Network|Dependency is redundant|The longest path between Tasks will determine the schedule. Dependencies that shortcut the longer path should be removed - they just clutter the schedule.|
 |32|WBS|Project has more than one top level task.|The WBS can have only one top level summary component.|
 |33|Project|Project Summary Task is visible|MS Project's implementation of the Project Summary Task confuses the cleanness of the WBS structure.  Hide the Project Summary Task.|
-"|36|Project|Recommend the following settings under File > Options > Schedule
+|36|Project|Recommend the following settings under File > Options > Schedule
    New tasks created: [Auto Scheduled]
    Auto scheduled tasks scheduled on: [Project Start Date]
    Duration is entered in: [Days]
@@ -51,7 +51,7 @@
 |42|WBS|Only this Summary Task's Finish Milestone's name may begin with 'Finish '|To avoid confusion, use a word like "End" instead of "Finish" for other milestones.|
 |44|Task Identity|Task with duplicate 'Permanent ID' field|If there is a Custom Number Field called "Permanent ID" defined, its value must be unique.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
 |46|Network|Tasks with common predecessors suggests that an Interim Milestone is missing|If tasks "C" and "D" both are preceded by tasks "A" and "B" it would be clearer if you added a milestone "E" between them. Milestone "E" is preceded by both "A" and "B" and also, Milestone "E" is succeeded by both "C" and "D". |
-"|47|Project|Recommend the following settings under Project > Project Information
+|47|Project|Recommend the following settings under Project > Project Information
    Schedule From [Project Start Date]|MS Project defaults to scheduling from the Project Start Date. Scheduling from another date adds little value but does add opportunity for unexpected behaviour of your project information.|"
 |49|Task Identity|Permanent ID field must be 1 or greater|If there is a Custom Number Field called "Permanent ID" defined, its value must be 1 or greater.  This message will only appear if you have defined a Custom Number Field called "Permanent ID"|
 |50|Resources|Task is Effort Driven.|MS Project defaults to not Effort Driven. The Effort Driven mode adds little value but does add opportunity for unexpected behaviour of your project information.|
