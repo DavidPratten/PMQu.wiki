@@ -1,4 +1,5 @@
 *Installing PMQu requires beginner skills in using Visual Basic for Microsoft Office Applications (VBA), and the ability to unzip a Zip archive.* 
+
 PMQu is a Visual Basic for Applications macro that works with MS Project 2010-2013.  Here are the instructions for a first time installation.
 * Download the [latest version](https://github.com/DavidPratten/PMQu/archive/master.zip) of PMQu
 * Unzip the downloaded PMQu-master.zip file, and note the folder which now contains PMQu.bas
