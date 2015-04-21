@@ -1,5 +1,3 @@
-Welcome to the PMQu wiki!
-
 Quick links to detailed documentation.
 * [Installing](Installing)
 * [Upgrading](Upgrading)
