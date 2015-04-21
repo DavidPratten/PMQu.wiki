@@ -7,12 +7,6 @@ Quick links to detailed documentation.
 ##Background
 The open source add-in for MS Project called “PMQu” assists project
 managers to create, and maintain, quality-checked project information.
-Elsewhere, I have
-[argued](http://davidpratten.com/2014/12/20/having-a-common-definition-of-deliverable-in-both-wbs-and-the-schedule-network/)
-for greater coherence between the WBS and Schedule Network, and then [here](http://davidpratten.com/2015/01/26/wbs-and-schedule-network-coherence-at-scale/)
- introduced the means to automate this coherence
-by applying the Schedule Network 100 percent rule and the Add and
-Prune Dependencies algorithm. 
 
 This introductory page introduces PMQu, a MS Project
 add-in that implements this rule and algorithm and other best practice
@@ -46,7 +40,12 @@ For this context, from where has the author drawn the quality checks?
 
 Firstly, PMQu checks the coherence between the WBS and Schedule Network
 using the Schedule Network 100 percent rule and the Add and Prune
-Dependencies algorithm that were referred to earlier.
+Dependencies algorithm.  For a backgrounder on these checks, I advocate
+[here](http://davidpratten.com/2014/12/20/having-a-common-definition-of-deliverable-in-both-wbs-and-the-schedule-network/)
+for  greater coherence between the WBS and Schedule Network, and then [here](http://davidpratten.com/2015/01/26/wbs-and-schedule-network-coherence-at-scale/)
+I introduced the means to automate this coherence
+by applying the Schedule Network 100 percent rule and the Add and
+Prune Dependencies algorithm.
 
 Secondly, and equally importantly, PMQu performs quality checks
 according to best practice guidance found in the following six
