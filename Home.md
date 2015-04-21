@@ -6,11 +6,7 @@ Quick links to detailed documentation.
 
 ##Background
 The open source add-in for MS Project called “PMQu” assists project
-managers to create, and maintain, quality-checked project information.
-
-This introductory page introduces PMQu, a MS Project
-add-in that implements this rule and algorithm and other best practice
-quality checks. Firstly, we review the benefits of quality checking
+managers to create, and maintain, quality-checked project information. Firstly, we review the benefits of quality checking
 project information, and then, after pointing to the sources of the
 quality checks, the PMQu add-in is introduced and the introduction concludes
 with a short invitation to use the software tool.
