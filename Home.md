@@ -84,7 +84,7 @@ breakdown of the quality checks by area with some examples:
 ##Next steps 
 
 You are invited to install, and use, PMQu under the open source MIT
-license. The software is proof-of-concept rather than a polished product and your comments and questions are welcome via GitHub issues.
+license. The software is proof-of-concept rather than a polished product and your comments and questions are welcome via GitHub [issues](https://github.com/DavidPratten/PMQu/issues).
 
 The author relies on the PMQu add-in for MS Project to check project
 information quality for his projects. How will you use it? The MIT
