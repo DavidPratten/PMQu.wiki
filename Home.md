@@ -1,6 +1,7 @@
 Quick links to detailed documentation.
 * [Installing](Installing)
 * [Upgrading](Upgrading)
+* [Samples](Samples)
 * [Quality Checks](QualityChecks)
 
 ##Background
