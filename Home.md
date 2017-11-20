@@ -75,7 +75,7 @@ breakdown of the quality checks by area with some examples:
 |Progress|5|Milestone’s %Complete must either be 0% or 100%.|
 |Total|55||
 
-***Table 1. –****A breakdown of the quality checks with some examples*
+*** Table 1. –*** *A breakdown of the quality checks with some examples*
 
 ## Next steps 
 
