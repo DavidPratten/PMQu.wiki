@@ -1,5 +1,5 @@
 | Check ID | Theme | Name | Explanation |
-| ---: | :--- | :--- | :--- | "
+| ---: | :--- | :--- | :--- |
 | 1 | Resources | Summary with Resource Assignments | Resource Assignments are kept on Activities |
 | 2 | Network | Summary with Successors | Only Milestones and Tasks participate in the Schedule Network. |
 | 3 | Network | Summary with Predecessors | Only Milestones and Tasks participate in the Schedule Network. |
