@@ -4,14 +4,14 @@ Quick links to detailed documentation.
 * [Samples](Samples)
 * [Quality Checks](QualityChecks)
 
-##Background
+## Background
 The open source add-in for MS Project called “PMQu” assists project
 managers to create, and maintain, quality-checked project information. Firstly, we review the benefits of quality checking
 project information, and then, after pointing to the sources of the
 quality checks, the PMQu add-in is introduced and the introduction concludes
 with a short invitation to use the software tool.
 
-##Context, and why perform quality checks? 
+## Context, and why perform quality checks? 
 
 Managing quality, including that of project plans, is a challenge
 involving both people and process. PMQu will automate just one aspect of
@@ -32,7 +32,7 @@ checking can:
 
 For this context, from where has the author drawn the quality checks?
 
-##Sources of Quality Checks 
+## Sources of Quality Checks 
 
 Firstly, PMQu checks the coherence between the WBS and Schedule Network
 using the Schedule Network 100 percent rule and the Add and Prune
@@ -57,7 +57,7 @@ recommended sources:
 Naturally, not every piece of advice is checked. Instead, PMQu checks an
 integrated set of guidance drawn from all these sources.
 
-##PMQu Add-in for MS Project 
+## PMQu Add-in for MS Project 
 
 The PMQu open source add-in for MS Project 2010/2013 reads the current
 project and creates a report in the user’s browser covering about 50 separate
@@ -77,7 +77,7 @@ breakdown of the quality checks by area with some examples:
 
 ***Table 1. –****A breakdown of the quality checks with some examples*
 
-##Next steps 
+## Next steps 
 
 You are invited to install, and use, PMQu under the open source MIT
 license. The software is a robust prototype rather than a "single click installer" type product and your comments and questions are welcome via GitHub [issues](https://github.com/DavidPratten/PMQu/issues).
